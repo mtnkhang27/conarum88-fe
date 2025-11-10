@@ -1,0 +1,63 @@
+{
+  "common": {
+    "add": "Thêm mới",
+    "edit": "Sửa",
+    "delete": "Xóa",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận",
+    "search": "Tìm kiếm",
+    "loading": "Đang tải...",
+    "saving": "Đang lưu...",
+    "noData": "Chưa có dữ liệu",
+    "error": "Đã có lỗi xảy ra",
+    "success": "Thành công",
+    "total": "Tổng số",
+    "required": "Bắt buộc",
+    "optional": "Tùy chọn"
+  },
+  "crud": {
+    "add": "Thêm {{entity}}",
+    "edit": "Sửa {{entity}}",
+    "delete": "Xóa {{entity}}",
+    "deleteConfirm": "Bạn có chắc chắn muốn xóa {{entity}} này?",
+    "createSuccess": "Thêm {{entity}} thành công",
+    "updateSuccess": "Cập nhật {{entity}} thành công",
+    "deleteSuccess": "Xóa {{entity}} thành công",
+    "emptyState": "Chưa có {{entity}} nào",
+    "emptyStateDesc": "Hãy thêm {{entity}} đầu tiên!"
+  },
+  "entities": {
+    "nation": "Quốc gia",
+    "nations": "Quốc gia",
+    "team": "Đội bóng",
+    "teams": "Đội bóng",
+    "player": "Cầu thủ",
+    "players": "Cầu thủ",
+    "tournament": "Giải đấu",
+    "tournaments": "Giải đấu",
+    "match": "Trận đấu",
+    "matches": "Trận đấu"
+  },
+  "fields": {
+    "name": "Tên",
+    "isoCode": "Mã ISO",
+    "region": "Khu vực",
+    "code": "Mã",
+    "description": "Mô tả",
+    "createdAt": "Ngày tạo",
+    "modifiedAt": "Ngày cập nhật"
+  },
+  "placeholders": {
+    "name": "Nhập tên",
+    "isoCode": "VD: VN, USA",
+    "region": "VD: Đông Nam Á",
+    "search": "Tìm kiếm..."
+  },
+  "validation": {
+    "required": "Trường này là bắt buộc",
+    "maxLength": "Tối đa {{max}} ký tự",
+    "minLength": "Tối thiểu {{min}} ký tự",
+    "invalid": "Giá trị không hợp lệ"
+  }
+}

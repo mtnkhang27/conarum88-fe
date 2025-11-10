@@ -1,0 +1,63 @@
+{
+  "common": {
+    "add": "Add New",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "search": "Search",
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "noData": "No data available",
+    "error": "An error occurred",
+    "success": "Success",
+    "total": "Total",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "crud": {
+    "add": "Add {{entity}}",
+    "edit": "Edit {{entity}}",
+    "delete": "Delete {{entity}}",
+    "deleteConfirm": "Are you sure you want to delete this {{entity}}?",
+    "createSuccess": "{{entity}} created successfully",
+    "updateSuccess": "{{entity}} updated successfully",
+    "deleteSuccess": "{{entity}} deleted successfully",
+    "emptyState": "No {{entity}} yet",
+    "emptyStateDesc": "Add your first {{entity}}!"
+  },
+  "entities": {
+    "nation": "Nation",
+    "nations": "Nations",
+    "team": "Team",
+    "teams": "Teams",
+    "player": "Player",
+    "players": "Players",
+    "tournament": "Tournament",
+    "tournaments": "Tournaments",
+    "match": "Match",
+    "matches": "Matches"
+  },
+  "fields": {
+    "name": "Name",
+    "isoCode": "ISO Code",
+    "region": "Region",
+    "code": "Code",
+    "description": "Description",
+    "createdAt": "Created At",
+    "modifiedAt": "Modified At"
+  },
+  "placeholders": {
+    "name": "Enter name",
+    "isoCode": "E.g: VN, USA",
+    "region": "E.g: Southeast Asia",
+    "search": "Search..."
+  },
+  "validation": {
+    "required": "This field is required",
+    "maxLength": "Maximum {{max}} characters",
+    "minLength": "Minimum {{min}} characters",
+    "invalid": "Invalid value"
+  }
+}
